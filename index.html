@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Management</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Product Management System</h1>
+
+    <div>
+        <h3>Add New Product</h3>
+        <input id="name" placeholder="Name">
+        <input id="description" placeholder="Description">
+        <input id="price" placeholder="Price">
+        <input id="category" placeholder="Category">
+        <input id="stock_quantity" placeholder="Stock Quantity">
+        <button onclick="createProduct()">Add Product</button>
+    </div>
+
+    <hr>
+
+    <div>
+        <h3>Product List</h3>
+        <button onclick="loadProducts()">Load Products</button>
+        <div id="product-list"></div>
+    </div>
+</body>
+</html>
